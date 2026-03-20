@@ -1,0 +1,129 @@
+<Page
+    x:Class="Sudoku.GamePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Background="White">
+
+        <!-- chia 3 hàng để căn giữa -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="1"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Spacing="15">
+
+            <!-- TITLE -->
+            <TextBlock
+                Text="Sudoku"
+                FontSize="48"
+                FontWeight="Bold"
+                Foreground="Black"
+                HorizontalAlignment="Center"/>
+
+            
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        Spacing="40">
+
+                <TextBlock
+                    x:Name="txtLevel"
+                    FontSize="18"
+                    Foreground="Black"/>
+
+                <TextBlock
+                    x:Name="txtTimer"
+                    FontSize="18"
+                    Foreground="Green"/>
+
+                <TextBlock
+                    x:Name="txtMistake"
+                    Text="Mistakes: 0"
+                    FontSize="18"
+                    Foreground="Red"/>
+
+            </StackPanel>
+
+            <!-- BOARD -->
+            <Border
+                BorderBrush="Black"
+                BorderThickness="4"
+                CornerRadius="20"
+                Padding="10"
+                Background="White">
+
+                <Grid x:Name="SudokuGrid"
+                      Width="450"
+                      Height="450"/>
+
+            </Border>
+
+            <StackPanel Orientation="Horizontal"
+            HorizontalAlignment="Center"
+            Spacing="10">
+
+                <Button Content="1" Click="Number_Click" Width="45" Height="45" FontSize="18" FontWeight="Bold" Background="#FF5DA2"/>
+                <Button Content="2" Click="Number_Click" Width="45" Height="45" FontSize="18" FontWeight="Bold" Background="#FF5DA2"/>
+                <Button Content="3" Click="Number_Click" Width="45" Height="45" FontSize="18" FontWeight="Bold" Background="#FF5DA2"/>
+                <Button Content="4" Click="Number_Click" Width="45" Height="45" FontSize="18" FontWeight="Bold" Background="#FF5DA2"/>
+                <Button Content="5" Click="Number_Click" Width="45" Height="45" FontSize="18" FontWeight="Bold" Background="#FF5DA2"/>
+                <Button Content="6" Click="Number_Click" Width="45" Height="45" FontSize="18" FontWeight="Bold" Background="#FF5DA2"/>
+                <Button Content="7" Click="Number_Click" Width="45" Height="45" FontSize="18" FontWeight="Bold" Background="#FF5DA2"/>
+                <Button Content="8" Click="Number_Click" Width="45" Height="45" FontSize="18" FontWeight="Bold" Background="#FF5DA2"/>
+                <Button Content="9" Click="Number_Click" Width="45" Height="45" FontSize="18" FontWeight="Bold" Background="#FF5DA2"/>
+
+            </StackPanel>
+            
+            <!-- GAME BUTTONS -->
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        Spacing="20">
+
+                <Button Content="New Game"
+                        Click="NewGame_Click"
+                        Width="120"
+                        Height="40"
+                        Background="#FF5DA2"
+                        Foreground="White"/>
+
+                <Button Content="Erase"
+                        Click="Erase_Click"
+                        Width="120"
+                        Height="40"
+                        Background="#FFB74D"
+                        Foreground="White"/>
+
+                <Button x:Name="btnNote"
+                        Content="Note"
+                        Click="Note_Click"
+                        Width="120"
+                        Height="40"
+                        Background="#5DA2FF"
+                        Foreground="White"/>
+
+                <Button x:Name="btnHint" 
+                        Content="Hint"
+                        Click="Hint_Click"
+                        Width="120"
+                        Height="40"
+                        Background="#00C853"
+                        Foreground="White"/>
+
+                <Button Content="Back to Menu"
+                        Click="Back_Click"
+                        Width="120"
+                        Height="40"
+                        Background="Red"
+                        Foreground="White"/>
+
+            </StackPanel>
+
+        </StackPanel>
+
+    </Grid>
+
+</Page>

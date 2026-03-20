@@ -1,0 +1,49 @@
+<Page
+    x:Class="Sudoku.LevelPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Background="White">
+
+        <StackPanel
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"
+            Spacing="30">
+
+            <!-- TITLE -->
+            <TextBlock
+                Text="Select Level"
+                FontSize="48"
+                FontWeight="Bold"
+                Foreground="#FF5DA2"
+                HorizontalAlignment="Center"/>
+
+            <!-- BUTTONS -->
+            <Button Content="Easy"
+                    Click="Easy_Click"
+                    Width="220"
+                    Height="55"
+                    Background="#FF5DA2"
+                    Foreground="White"
+                    HorizontalAlignment="Center"/>
+
+            <Button Content="Medium"
+                    Click="Medium_Click"
+                    Width="220"
+                    Height="55"
+                    Background="#FF5DA2"
+                    Foreground="White"
+                    HorizontalAlignment="Center"/>
+
+            <Button Content="Hard"
+                    Click="Hard_Click"
+                    Width="220"
+                    Height="55"
+                    Background="#FF5DA2"
+                    Foreground="White"
+                    HorizontalAlignment="Center"/>
+
+        </StackPanel>
+
+    </Grid>
+</Page>

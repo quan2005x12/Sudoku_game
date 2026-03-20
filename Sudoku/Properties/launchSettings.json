@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Sudoku (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Sudoku (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
